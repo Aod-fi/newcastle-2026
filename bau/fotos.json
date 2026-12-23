@@ -1,0 +1,238 @@
+{
+ "orte": {
+  "redhead-beach": {
+   "datei": "redhead-beach.jpg",
+   "alt": "Der alte Hai-Ausguck am Redhead Beach",
+   "urheber": "Awais leo",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Redhead_Beach.jpg"
+  },
+  "merewether-beach": {
+   "datei": "merewether-beach.jpg",
+   "alt": "Merewether Beach am späten Nachmittag",
+   "urheber": "DaHuzyBru",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Merewether_Beach,_Newcastle_NSW,_December_2025_01.jpg"
+  },
+  "merewether-ocean-baths": {
+   "datei": "merewether-ocean-baths.jpg",
+   "alt": "Merewether Ocean Baths mit Blick aufs Meer",
+   "urheber": "DaHuzyBru",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Merewether_Ocean_Baths,_December_2025_01.jpg"
+  },
+  "newcastle-ocean-baths": {
+   "datei": "newcastle-ocean-baths.jpg",
+   "alt": "Die Art-déco-Fassade der Newcastle Ocean Baths",
+   "urheber": "DaHuzyBru",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Newcastle_Ocean_Baths,_December_2025_05.jpg"
+  },
+  "bogey-hole": {
+   "datei": "bogey-hole.jpg",
+   "alt": "Bogey Hole von oben",
+   "urheber": "John Morton",
+   "lizenz": "CC BY 2.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Bogey_Hole_(Commandant's_Baths),_Newcastle,_NSW.jpg"
+  },
+  "nobbys-beach": {
+   "datei": "nobbys-beach.jpg",
+   "alt": "Nobbys Beach",
+   "urheber": "DaHuzyBru",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Nobbys_Beach,_New_South_Wales,_Dec_2025_02.jpg"
+  },
+  "nobbys-lighthouse": {
+   "datei": "nobbys-lighthouse.jpg",
+   "alt": "Nobbys Lighthouse",
+   "urheber": "Mitch Ames",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Nobbys_Lighthouse_2013.JPG"
+  },
+  "newcastle-beach": {
+   "datei": "newcastle-beach.jpg",
+   "alt": "Surfer am Newcastle Beach",
+   "urheber": "KeepActive Australia",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:A_surfer_riding_a_wave_at_Newcastle_Beach_with_onlookers_in_the_shallows,_Newcastle,_New_South_Wales,_Australia.jpg"
+  },
+  "caves-beach": {
+   "datei": "caves-beach.jpg",
+   "alt": "Meereshöhlen am Caves Beach",
+   "urheber": "Poyt448, Peter Woodard",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Boolaroo_Sub_Group_Caves_Beach.jpg"
+  },
+  "newcastle-memorial-walk": {
+   "datei": "newcastle-memorial-walk.jpg",
+   "alt": "Silhouetten von Soldaten am Memorial Walk",
+   "urheber": "DaHuzyBru",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Newcastle_Memorial_Walk,_December_2025_03.jpg"
+  },
+  "strzelecki-lookout": {
+   "datei": "strzelecki-lookout.jpg",
+   "alt": "Blick vom Höhenweg an der Küste",
+   "urheber": "DaHuzyBru",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Newcastle_Memorial_Walk,_December_2025_04.jpg"
+  },
+  "fort-scratchley": {
+   "datei": "fort-scratchley.jpg",
+   "alt": "Eingang zum Fort Scratchley",
+   "urheber": "DaHuzyBru",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Fort_Scratchley,_December_2025_05.jpg"
+  },
+  "king-edward-park": {
+   "datei": "king-edward-park.jpg",
+   "alt": "King Edward Park und die Küste",
+   "urheber": "scevdog",
+   "lizenz": "CC BY 2.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:King_Edward_Park_Newcastle_NSW.jpg"
+  },
+  "newcastle-museum": {
+   "datei": "newcastle-museum.jpg",
+   "alt": "Die alten Bahnwerkstätten, heute Newcastle Museum",
+   "urheber": "Hugh Llewelyn",
+   "lizenz": "CC BY-SA 2.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Honeysuckle_Railway_Workshops_(2)_(cropped).jpg"
+  },
+  "newcastle-art-gallery": {
+   "datei": "newcastle-art-gallery.jpg",
+   "alt": "Ausstellungsraum der Newcastle Art Gallery",
+   "urheber": "HBlib",
+   "lizenz": "CC0",
+   "lizenzUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Newcastle_Art_Gallery_-_2026_gallery_interior.jpg"
+  },
+  "blackbutt-reserve": {
+   "datei": "blackbutt-reserve.jpg",
+   "alt": "Kookaburra im Blackbutt Reserve",
+   "urheber": "Ymaup",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Laughing_Kookaburra_2.JPG"
+  },
+  "glenrock": {
+   "datei": "glenrock.jpg",
+   "alt": "Wasserfall am Flaggy Creek in Glenrock",
+   "urheber": "Daviddiehmphotography",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Glenrock_State_Conservation_Area_-_Flaggy_Creek_Waterfall.jpg"
+  },
+  "stockton-duenen": {
+   "datei": "stockton-duenen.jpg",
+   "alt": "Kamele in den Dünen von Stockton",
+   "urheber": "Cherry Laithang",
+   "lizenz": "CC0",
+   "lizenzUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Stockton_Sand_Dunes,_Salt_Ash,_Australia_(Unsplash_Hyp37Eif3II).jpg"
+  },
+  "tomaree-head": {
+   "datei": "tomaree-head.jpg",
+   "alt": "Blick vom Tomaree Head",
+   "urheber": "Maurice van Creij",
+   "lizenz": "CC BY 3.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Tomaree_Head_-_panoramio_(3).jpg"
+  },
+  "zenith-beach": {
+   "datei": "zenith-beach.jpg",
+   "alt": "Zenith Beach mit Tomaree Head",
+   "urheber": "Maurice van Creij",
+   "lizenz": "CC BY 3.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Zenith_Beach_-_panoramio.jpg"
+  },
+  "shoal-bay": {
+   "datei": "shoal-bay.jpg",
+   "alt": "Shoal Bay von oben",
+   "urheber": "Phil Whitehouse",
+   "lizenz": "CC BY 2.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Shoal_Bay_NSW.jpg"
+  },
+  "hunter-valley-gardens": {
+   "datei": "hunter-valley-gardens.jpg",
+   "alt": "Eingang der Hunter Valley Gardens",
+   "urheber": "CassieShepherd",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Hunter_Valley_Gardens_Entrance.jpg"
+  },
+  "maitland-regional-art-gallery": {
+   "datei": "maitland-regional-art-gallery.jpg",
+   "alt": "Maitland Regional Art Gallery",
+   "urheber": "DaHuzyBru",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Maitland_Regional_Art_Gallery,_December_2025_02.jpg"
+  },
+  "warners-bay": {
+   "datei": "warners-bay.jpg",
+   "alt": "Abend am Ufer von Warners Bay",
+   "urheber": "Chris.sherlock2",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:View_over_Warners_Bay_from_the_foreshore.jpg"
+  }
+ },
+ "titel": {
+  "datei": "titel.jpg",
+  "alt": "King Edward Park und die Küste",
+  "urheber": "scevdog",
+  "lizenz": "CC BY 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:King_Edward_Park_Newcastle_NSW.jpg"
+ },
+ "kacheln": {
+  "strand": "merewether-ocean-baths.jpg",
+  "natur": "glenrock-lagune.jpg",
+  "blick": "strzelecki-lookout.jpg",
+  "pub": "bier.jpg",
+  "cafe": "",
+  "kultur": "newcastle-art-gallery.jpg"
+ },
+ "weitere": [
+  {
+   "datei": "wein.jpg",
+   "alt": "Weinberge bei Pokolbin im Hunter Valley",
+   "urheber": "Gmie223",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Pokolbin,_The_Hunter_Valley,_NSW.jpg"
+  },
+  {
+   "datei": "bier.jpg",
+   "alt": "Bier-Probierbrett, Symbolbild aus Brisbane",
+   "urheber": "Kgbo",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Story_Bridge_Hotel_06.JPG"
+  },
+  {
+   "datei": "glenrock-lagune.jpg",
+   "alt": "Lagune in Glenrock",
+   "urheber": "Daviddiehmphotography",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Glenrock_State_Conservation_Area.jpg"
+  }
+ ]
+}

@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Newcastle im Sommer</title>
+<meta name="description" content="Strände, Pubs und Ausflüge rund um Newcastle in Australien, mit Karte und Merkliste.">
+<meta name="claude:search" content="Reiseführer für Newcastle NSW, Lake Macquarie, Port Stephens und Hunter Valley mit geprüften Orten, Karte und Satellitenbild, Feiertagszeiten, Ebbe am Caves Beach, Tipps bei Regen, Pubs mit Steak, Brauereien und Terminen bis Januar 2027.">
+<meta name="theme-color" content="#0b6670">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1719);--ink:light-dark(#142427,#ecf2f2);--soft:light-dark(#566668,#a5b5b6);--line:light-dark(#dfe6e6,#2a383a);--fill:light-dark(#f2f6f5,#182325);--acc:light-dark(#0b6670,#7fd0d6);--onacc:light-dark(#fff,#062a2e);--sea:light-dark(#bfdfe2,#15333a);--shore:light-dark(#9ccbd0,#1f4850);--land:light-dark(#f6f0df,#2b3633);--wood:light-dark(#dde8c8,#2f4438);--road:light-dark(#dccfae,#4c5750);--sun:light-dark(#ffcf4a,#f2bd35);--red:light-dark(#b3262f,#ff9a94);--green:light-dark(#0c6b32,#7fdc9f);
+--strand:#1f6fb2;--pub:#a85f00;--cafe:#7a5230;--natur:#2f7d4f;--blick:#6b4fa0;--kultur:#b83a4b;--tab:calc(60px + env(safe-area-inset-bottom))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Anuphan,"Segoe UI",system-ui,sans-serif;overflow-x:clip;padding-bottom:var(--tab)}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}h1,h2,h3{line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(40px,6.500vw,72px);font-weight:700;line-height:1;letter-spacing:-.025em}h2{font-size:clamp(24px,3vw,32px);font-weight:700;letter-spacing:-.015em}h3{font-size:18px;font-weight:600;line-height:1.3}
+.w{max-width:1160px;margin:auto;padding-inline:max(16px,env(safe-area-inset-left))}.band{padding-block:clamp(32px,4.500vw,56px)}.band+.band:not(.alt){padding-top:0}.alt{background:var(--fill)}.alt+.band{padding-top:clamp(32px,4.500vw,56px)!important}
+a{color:var(--acc)}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button,.btn,input,select{font:inherit;color:inherit;min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:6px 14px}
+button,.btn{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:600}
+.main{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+.k{font-size:15.5px;color:var(--soft)}.t{font-size:15.5px;font-weight:600;color:var(--acc)}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.a{display:flex;flex-wrap:wrap;gap:8px}.ai{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;color:#fff;flex:none}.ai svg.i{width:15px;height:15px}.kat .ai{width:44px;height:44px;margin-bottom:auto}.kat .ai svg.i{width:26px;height:26px}
+.st{font-weight:600;white-space:nowrap}.st i{color:light-dark(#a86400,#ffc93d);font-style:normal}.st small{font-weight:400;font-size:15px;color:var(--soft)}
+.auf{color:var(--green);font-weight:600}.zug{color:var(--red);font-weight:600}
+#tabs{position:fixed;inset:auto 0 0;z-index:20;background:var(--bg);border-top:1px solid var(--line);display:flex;padding-bottom:env(safe-area-inset-bottom)}
+#tabs a{flex:1;display:grid;justify-items:center;align-content:center;gap:1px;height:59px;color:var(--soft);text-decoration:none;font-size:13.5px;font-weight:600}
+#tabs a[aria-current]{color:var(--acc)}#n:not(:empty){background:var(--acc);color:var(--onacc);border-radius:10px;padding:0 6px;margin-left:4px;font-size:12.5px}
+/* Start */
+.hero{position:relative;color:#fff;background:#12343a;display:grid;min-height:min(66vh,520px);align-items:end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 30%,#04191dcc 75%,#04191de6)}
+.hero .w{margin-block:0;position:relative;z-index:1;width:100%;padding-block:24px 28px}.hero p{margin-top:10px;max-width:46ch;font-size:18px}.hero .btn{margin-top:18px;background:#fff;color:#142427;border-color:#fff}
+.kat{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:16px}
+.kat button{position:relative;height:118px;border:0;border-radius:16px;overflow:hidden;padding:12px 14px;background:var(--fill);display:flex;flex-direction:column;align-items:start;justify-content:end;gap:0;text-align:left;line-height:1.25;font-weight:400}
+.kat b{font-size:18px;font-weight:600}.kat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.kat .mit{color:#fff}.kat .mit::after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 20%,#04191dd0)}.kat span,.kat b{position:relative;z-index:1}
+.kat>button:not(.mit){border:1px solid var(--line)}
+.karten{display:grid;grid-auto-flow:column;grid-auto-columns:min(72vw,270px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:16px -16px 0;padding:0 16px 12px;scroll-padding:16px;scrollbar-width:none}
+.fk{scroll-snap-align:start;position:relative;display:flex;flex-direction:column;gap:3px}.fk>button:first-child{border:0;padding:0;display:block;text-align:left;font-weight:400;background:none;width:100%;border-radius:16px}.fk .bild{display:block;height:170px;width:100%;border-radius:16px;object-fit:cover;background:var(--sea);margin-bottom:10px}
+.fk .merk{position:absolute;right:10px;top:10px;border:0;width:44px;padding:0;border-radius:50%}.fk .merk span{display:none}
+.tipps{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 48px}
+.zeile{width:100%;border:0;border-top:1px solid var(--line);border-radius:0;background:none;padding:14px 0;display:grid;grid-template-columns:1fr auto;gap:2px 14px;text-align:left;font-weight:400;align-items:start;justify-content:initial}.zeile h3{display:flex;gap:8px;align-items:start}.zeile>div{display:grid;gap:2px}.zeile img{width:84px;height:84px;object-fit:cover;border-radius:12px}
+.zwei{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:36px 56px}
+.reihe{display:grid;grid-template-columns:96px 1fr;gap:0 16px;margin-top:14px}.reihe>*{padding-block:9px;border-top:1px solid var(--line);margin:0}.reihe dt{font-weight:600}
+.hinweis{border:1px solid var(--line);border-radius:16px;padding:18px 20px;max-width:80ch}.hinweis p{margin-top:6px}
+/* Orte: am Handy Karte mit hochziehbarer Liste, am Computer nebeneinander */
+#orte{position:fixed;inset:0 0 var(--tab);overflow:hidden;--h:46%}
+.map{position:absolute;inset:0;background:var(--sea);touch-action:none}.map>*{position:absolute}#grund,#svg{inset:0;width:100%;height:100%;display:block}#svg{user-select:none;-webkit-user-select:none;touch-action:none;cursor:grab}#svg:active{cursor:grabbing}
+.karte text{font:600 14px Anuphan,sans-serif;fill:var(--ink);paint-order:stroke;stroke:light-dark(#fffffff0,#0f1719e6);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+.karte .ort{text-anchor:middle;fill:light-dark(#43565a,#b9c7c8);font-weight:600;font-size:13px}.karte .ort.g{font-size:15.5px;font-weight:700;fill:var(--ink)}.karte .ort.w{fill:light-dark(#1d6b7d,#7fc0cc);stroke:none;font-weight:500;font-style:italic;letter-spacing:.04em}
+.sat .karte :is(text,.ort.g){fill:#fff;stroke:#0b1f27cc}.sat .karte .ort.w{fill:#c9eef2}
+.karte .pin{cursor:pointer}.pin>circle{stroke:#fff;stroke-width:2.500;filter:drop-shadow(0 1px 2px #0006)}.pin .z{fill:none;stroke:#fff;stroke-width:2.200;stroke-linecap:round;stroke-linejoin:round}.pin .stern{fill:var(--sun);stroke:#fff;stroke-width:1.500;paint-order:stroke}.pin .herz{fill:#d8323e;stroke:#fff;stroke-width:3;paint-order:stroke}
+.pin.grp>circle{fill:var(--bg);stroke:none}.pin.grp path{fill:none;stroke-width:4}.pin.grp text{fill:var(--ink)!important;stroke:none!important;font-size:15px;font-weight:700;text-anchor:middle}
+.wahlpin{filter:drop-shadow(0 3px 4px #0007)}.hier{animation:puls 2s infinite}@keyframes puls{from{r:9px;opacity:.5}to{r:30px;opacity:0}}
+#masstab{left:80px;bottom:calc(var(--h) + 12px);z-index:2;font-size:12.5px;line-height:1.3;pointer-events:none;color:var(--ink);text-shadow:0 0 3px var(--bg),0 0 3px var(--bg),0 0 3px var(--bg)}#masstab i{display:block;height:5px;border:1.500px solid;border-top:0;margin-bottom:2px}#masstab b{font-weight:600}.sat #masstab{color:#fff;text-shadow:0 0 3px #000,0 0 3px #000}
+#satan{left:12px;bottom:calc(var(--h) + 12px);z-index:2;width:58px;height:58px;padding:0;border:2.500px solid #fff;border-radius:14px;box-shadow:0 2px 8px #0005;background:#cfe3bd center/cover;align-items:end;font-size:12.5px;line-height:1.1;color:#fff;text-shadow:0 0 3px #000,0 1px 3px #000;overflow:hidden}#satan span{padding-bottom:3px}[data-stufe="2"] :is(#satan,#masstab){visibility:hidden}
+.suche{position:absolute;z-index:3;left:12px;right:12px;top:12px;display:grid;gap:8px;pointer-events:none}.suche>*{pointer-events:auto}.suche .z{display:flex;gap:8px}.suche input{flex:1;border-radius:14px;min-height:48px;box-shadow:0 2px 10px #0003;border:0}.suche .z button{min-height:48px;border:0;box-shadow:0 2px 10px #0003;border-radius:14px}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-inline:-12px;padding:0 12px 4px}.chips button{flex:none;gap:7px;padding:4px 13px 4px 9px;box-shadow:0 1px 5px #0002;min-height:44px;font-size:16px;font-weight:500;border-radius:22px;border:1px solid var(--line)}[aria-pressed=true]:is(.chips button,.wahl button){background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.zoom{z-index:2;right:12px;bottom:calc(var(--h) + 12px);display:grid;gap:8px}[data-stufe="2"] .zoom{visibility:hidden}.zoom button{border:0;box-shadow:0 2px 8px #0004;width:46px;height:46px;padding:0;border-radius:14px}.zoom div{display:grid;border-radius:14px;box-shadow:0 2px 8px #0004;overflow:hidden}.zoom div button{box-shadow:none;border-radius:0}.zoom div button+button{border-top:1px solid var(--line)}
+#blatt{position:absolute;z-index:4;inset:auto 0 0;height:var(--h);background:var(--bg);border-radius:20px 20px 0 0;box-shadow:0 -4px 20px #0003;display:flex;flex-direction:column;transition:height .25s}.zoom,#satan,#masstab{transition:bottom .25s}#orte:has(.zieht) :is(.zoom,#satan,#masstab),#blatt.zieht{transition:none}
+#griff{border:0;background:none;width:100%;min-height:52px;padding:14px 16px 6px;position:relative;justify-content:space-between;touch-action:none;border-radius:20px 20px 0 0;flex:none}#griff::before{content:"";position:absolute;left:50%;top:7px;width:40px;height:4px;border-radius:2px;background:var(--line);translate:-50% 0;filter:contrast(.6)}
+#inhalt{overflow:auto;flex:1;padding:0 16px 24px;overscroll-behavior:contain}#inhalt h2{font-size:20px;margin:22px 0 8px}#inhalt h2:first-child{margin-top:4px}
+.det{display:grid;gap:8px}.det .gross{width:100%;height:210px;object-fit:cover;border-radius:16px}.det figcaption{font-size:14px;color:var(--soft);margin-top:4px}.det h2{font-size:25px!important;margin:4px 0 0!important}.th{color:var(--soft)}.src{font-size:15px;color:var(--soft)}.src a{display:inline-block;padding:4px 0;margin-right:12px}
+.merk[aria-pressed=true]{color:var(--red)}.merk[aria-pressed=true] svg{fill:currentColor}
+/* Praktisch */
+.col{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 48px;margin-top:20px}.col p{margin-top:5px}
+#filter{border:0;border-radius:20px 20px 0 0;width:100%;max-width:560px;margin:auto auto 0;padding:20px 16px calc(20px + env(safe-area-inset-bottom));background:var(--bg);color:var(--ink);max-height:86dvh}#filter::backdrop{background:#04191d99}#filter h3{margin:18px 0 8px}.wahl{display:flex;flex-wrap:wrap;gap:8px}.wahl button{border-radius:22px;font-weight:500}
+#toast{position:fixed;left:50%;bottom:calc(var(--tab) + 14px);translate:-50% 0;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:22px;z-index:30;width:max-content;max-width:90vw}
+#geteilt{background:var(--sun);color:#2b2000;position:relative;z-index:21}#geteilt .w{padding-block:16px;display:grid;gap:10px}#geteilt button{background:#2b2000;color:#fff;border:0;justify-self:start}
+footer{background:var(--fill)}footer summary{cursor:pointer;font-weight:600;padding:10px 0}footer li{font-size:15px;margin:4px 0}
+@media(min-width:900px){
+ body{padding-bottom:0}:root{--tab:0px}#tabs{position:sticky;inset:0 0 auto;border:0;border-bottom:1px solid var(--line);justify-content:center;gap:8px;padding:0}#tabs a{flex:none;display:flex;align-items:center;gap:8px;height:55px;padding:0 18px;font-size:17px}
+ .hero{min-height:min(540px,62vh)}.kat{grid-template-columns:repeat(6,1fr)}.kat button{height:170px}
+ .karten{grid-auto-flow:row;grid-template-columns:repeat(5,1fr);overflow:visible;margin-inline:0;padding-inline:0;gap:20px}#mliste{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+ #orte{inset:56px 0 0;display:grid;grid-template-columns:minmax(380px,460px) 1fr;grid-template-rows:auto minmax(0,1fr)}.suche{position:static;padding:14px 16px 6px;border-right:1px solid var(--line)}.suche input,.suche .z button{box-shadow:none;border:1px solid var(--line)}.chips{flex-wrap:wrap}
+ .map{position:relative;grid-area:1/2/3/3}.chips button{box-shadow:none}#satan,#masstab{bottom:16px}#masstab{left:84px}#blatt{position:static;height:auto!important;box-shadow:none;border-radius:0;border-right:1px solid var(--line)}#griff{pointer-events:none;min-height:40px;padding-top:6px}#griff::before,#griff svg{display:none}.zoom{bottom:16px}#filter{margin:auto;border-radius:20px}}
+@media(prefers-reduced-motion:reduce){#blatt{transition:none}::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
+@media(max-width:899px) and (max-height:700px){.zoom div{display:none}}@media(prefers-reduced-motion:reduce){.hier{animation:none;opacity:.25;r:20px}}
+</style></head><body>
+<nav id="tabs" aria-label="Bereiche">
+<a href="#start"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="10" r="4"/><path d="M12 2v1M4 10H3M21 10h-1M6 4l1 1M18 4l-1 1M2 18c3-2 5 2 8 0s5 2 8 0 3 0 4 0"/></svg>Start</a>
+<a href="#orte"><svg class="i" viewBox="0 0 24 24"><path d="M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/></svg>Orte</a>
+<a href="#merken"><svg class="i" viewBox="0 0 24 24"><path d="M12 20S4 15 4 9a4.300 4.300 0 0 1 8-2 4.300 4.300 0 0 1 8 2c0 6-8 11-8 11z"/></svg><span>Merkliste<span id="n"></span></span></a>
+<a href="#wissen"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.500v.1"/></svg>Praktisch</a></nav>
+<div id="geteilt" hidden><div class="w"><p id="gtext"></p><button id="gnehmen">Auf meine Merkliste</button></div></div>
+<main>
+<section id="start">
+ <div class="hero"><img id="hbild" alt="" hidden><div class="w"><h1>Newcastle im Sommer</h1><p id="intro"></p><a class="btn" href="#orte"><svg class="i" viewBox="0 0 24 24"><path d="M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/></svg>Karte öffnen</a></div></div>
+ <div class="band"><div class="w"><h2>Worauf habt ihr Lust?</h2><div class="kat" id="kat"></div></div></div>
+ <div class="band"><div class="w"><h2>Gut für den Anfang</h2><div class="karten" id="favs"></div></div></div>
+<div class="band"><div class="w"><h2>Wenn es regnet</h2><ul class="tipps" id="tipps"></ul><button id="alleregen" style="margin-top:14px"></button></div></div>
+ <div class="band alt"><div class="w zwei"><div><h2>Termine bis Anfang Januar</h2><dl class="reihe" id="termine"></dl></div><div><h2>Wetter und Meer</h2><dl class="reihe" id="klima"></dl><div id="wetter"></div></div></div></div>
+ <div class="band"><div class="w zwei"><div><h2>Ebbe am Caves Beach</h2><p style="margin-top:8px">Die Höhlen erreicht man nur rund um Niedrigwasser. Geht vorher hin und seid zurück, bevor das Wasser steigt. Genannt ist die Ebbe bei Tageslicht.</p><dl class="reihe" id="ebbe"></dl><p class="k" style="margin-top:12px">Berechnete Zeiten, einige Minuten Abweichung sind möglich. Aktuell bei <a href="https://tides.willyweather.com.au/nsw/hunter/caves-beach.html">WillyWeather</a>.</p></div>
+ <div style="display:grid;gap:16px;align-content:start"><div class="hinweis"><h3>Gerade zu oder in der Pause</h3><p>Das Gefängnis <a href="https://newywithkids.com.au/maitland-gaol/">Maitland Gaol</a> ist seit 2024 geschlossen, steht aber noch in vielen Reiseführern. Der <a href="https://newcastlecityfarmersmarket.com.au/market-calendar/">Farmers Market</a> beginnt erst wieder am 10. Januar, der Olive Tree Market im Februar.</p></div>
+ <div class="hinweis"><h3>Auch schön, aber mit wenigen Bewertungen</h3><p><a href="https://www.google.com/maps/search/?api=1&query=Catherine+Hill+Bay+Beach+NSW">Catherine Hill Bay</a>: Strand mit altem Kohlesteg, etwa 30 Autominuten südlich.</p><p><a href="https://www.google.com/maps/search/?api=1&query=Fernleigh+Track+Adamstown">Fernleigh Track</a>: 15 Kilometer auf einer alten Bahnstrecke von Adamstown über Redhead nach Belmont, zu Fuß oder mit dem Rad.</p></div></div></div></div>
+</section>
+<section id="orte" hidden aria-label="Karte und Orte">
+ <div class="suche"><div class="z"><input type="search" id="q" placeholder="Ort suchen" aria-label="Ort suchen"><button id="fauf"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M7 12h10M10 17h4"/></svg><span id="fn">Filter</span></button></div><div class="chips" id="chips"></div></div>
+ <div class="map" id="map"><canvas id="grund" aria-hidden="true"></canvas><svg class="karte" id="svg" role="img" aria-label="Karte von Newcastle und Umgebung. Alle Orte stehen auch in der Liste."></svg>
+ <button id="satan"><span></span></button><div id="masstab"><i></i><b></b><br><span></span></div>
+ <div class="zoom"><button id="ich" hidden aria-label="Wo bin ich?" title="Wo bin ich?"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6.500"/><circle cx="12" cy="12" r="1.500" fill="currentColor"/><path d="M12 2v3.500M12 18.500V22M2 12h3.500M18.500 12H22"/></svg></button><button id="zall" aria-label="Ganze Karte zeigen" title="Ganze Karte"><svg class="i" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button><div><button id="zin" aria-label="Näher heran"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><button id="zout" aria-label="Weiter weg"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button></div></div></div>
+ <div id="blatt"><button id="griff" aria-label="Liste größer oder kleiner ziehen"><span id="zahl" aria-live="polite"></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button><div id="inhalt"></div></div>
+</section>
+<section id="merken" hidden><div class="band"><div class="w"><h2>Merkliste</h2><p style="margin-top:8px;max-width:62ch">Merkt euch Orte mit dem Herz und schickt die Auswahl per WhatsApp. Gespeichert wird nur auf diesem Gerät.</p><div class="a" id="teilen" style="margin-top:16px"><a class="btn main" id="wa" target="_blank" rel="noopener">An WhatsApp senden</a><button id="kopie">Text kopieren</button><button id="mkarte">Auf der Karte</button></div><div class="karten" id="mliste"></div></div></div></section>
+<section id="wissen" hidden>
+<div class="band"><div class="w"><h2>Über die Feiertage</h2><div class="col">
+ <div><h3>Feiertage</h3><p>25., 26. und 28. Dezember sowie 1. Januar. Viele Lokale haben kürzer offen oder nehmen einen Aufschlag. Wo die Zeiten bekannt sind, stehen sie beim Ort.</p></div>
+ <div><h3>Einkaufen</h3><p>Coles und Woolworths sind am 25. Dezember zu und am 26. wieder offen. Charlestown Square hat am 26. von 8 bis 18 Uhr und am 1. Januar von 10 bis 16 Uhr offen (<a href="https://newywithkids.com.au/whats-open-in-newcastle-over-the-christmas-new-year-break/">Übersicht</a>).</p></div>
+ <div><h3>Züge nach Sydney</h3><p>Vom 28. bis 30. Dezember fahren zwischen Newcastle und Hornsby Busse statt Züge. Vor der Fahrt bei <a href="https://transportnsw.info">transportnsw.info</a> prüfen.</p></div></div></div></div>
+ <div class="band alt"><div class="w"><h2>Unterwegs</h2><div class="col">
+ <div><h3>Baden</h3><p>Nur zwischen den rot-gelben Flaggen schwimmen. In Newcastle wachen Rettungsschwimmer im Sommer täglich <a href="https://newcastle.nsw.gov.au/explore/recreation/beaches-and-baths/lifeguard-patrols">von 7 bis 17:30 Uhr</a>, an den Ozeanbädern ab 9 Uhr. Am Redhead, Caves und Blacksmiths Beach von 8:30 bis 18:15 Uhr.</p></div>
+ <div><h3>Ozeanbäder</h3><p>Die großen Meerwasserbecken kosten nichts. Newcastle wird mittwochs geputzt und ist dann zu, Merewether donnerstags.</p></div>
+ <div><h3>Sonne</h3><p>Die Sonne brennt hier stärker als in Europa. Hut, Shirt und Sonnencreme ab Faktor 50, mittags lieber Schatten.</p></div>
+ <div><h3>Auto und Alkohol</h3><p>Die Grenze liegt bei 0,5 Promille, Kontrollen sind häufig. Für Weingüter und Brauereien besser jemanden fahren lassen.</p></div>
+ <div><h3>Notfall</h3><p>Polizei, Feuerwehr und Rettung: <a href="tel:000">000</a>.</p></div></div></div></div>
+ <footer><div class="w band"><details style="margin-bottom:14px"><summary>Fotos und Lizenzen</summary><ul id="credits" style="padding-left:20px"></ul></details><p style="max-width:78ch">Aufgenommen sind Orte ab 4,4 Sternen und mit mehr als 50 Bewertungen bei Google. Pubs, Brauereien und Restaurants sind ab 4,1 Sternen dabei, weil auch beliebte Häuser dort oft unter 4,4 liegen. Bewertungen, Preise und Zeiten sind vom <span id="stand"></span>. Karte: © OpenStreetMap-Mitwirkende, Overture Maps. Satellitenbild: enthält veränderte Copernicus-Sentinel-Daten 2026. Höhen: Terrain Tiles von Mapzen, unter anderem aus SRTM-Daten.</p><p id="ver" style="margin-top:10px"></p></div></footer>
+</section></main>
+<dialog id="filter" aria-label="Filter"><h2>Filter</h2><h3>Art</h3><div class="wahl" id="wart"></div><h3>Nur anzeigen</h3><div class="wahl" id="wnur"></div><h3>Sortieren</h3><div class="wahl" id="wsort"></div><div class="a" style="margin-top:22px"><button class="main" id="fzu" style="flex:1"></button><button id="fweg">Zurücksetzen</button></div></dialog><div id="toast" role="status" hidden></div>
+<!-- Alle Inhalte hier pflegen. Keine Unterkünfte, Buchungen, Reisedaten oder Telefonnummern von Personen eintragen. -->
+<script type="application/json" id="trip-data">/*DATA*/</script>
+<script type="application/json" id="map-data">/*MAP*/</script>
+<script>
+{
+const D=JSON.parse(document.getElementById("trip-data").textContent),G=JSON.parse(document.getElementById("map-data").textContent);
+const $=i=>document.getElementById(i),P=D.orte,by=Object.fromEntries(P.map(p=>[p.id,p]));
+// Als eigene Webseite gibt es zusätzlich Offline-Betrieb, Standort, Vorhersage und Teilen per Link.
+const WEB=/(^|\.)github\.io$|^localhost$/.test(location.hostname);
+const ART={strand:"Strände",pub:"Pubs und Wein",blick:"Aussicht",natur:"Natur",kultur:"Kultur",cafe:"Cafés"},MITTE=[-32.9272,151.7765],GRP={steak:"Pubs mit gutem Steak",bier:"Brauereien",essen:"Weitere Lokale",wein:"Weingüter"},NUR={auf:"Jetzt offen",regen:"Bei Regen",frei:"Kostenlos",merk:"Gemerkt"},SORT={nah:"Nah an der Innenstadt",gut:"Beste Bewertung",viel:"Meiste Bewertungen"};
+const SYM={strand:"M12 4v16M4 12a8 8 0 0 1 16 0zM8 20h8",pub:"M6 9h9v11H6zM15 11h2a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-2M6 9a2.500 2.500 0 0 1 1-4 3 3 0 0 1 5-1 2.500 2.500 0 0 1 3 5M9 12.500v4M12 12.500v4",cafe:"M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5zM16 10h1.500a2.500 2.500 0 0 1 0 5H16M9 3v3M12.500 3v3",natur:"M12 21v-6M12 15H6l3.500-4.500H7L12 3l5 7.500h-2.500L18 15z",blick:"M2.500 19l6.500-11 4.500 7 2-3 6 7zM17.500 6v.1",kultur:"M3 9l9-5 9 5zM5 20h14M6.500 10v7M10.200 10v7M13.800 10v7M17.500 10v7"},STERN="M12 3l2.700 5.600 6.100.9-4.400 4.300 1 6.100L12 17l-5.400 2.900 1-6.100L3.200 9.500l6.100-.9z",HERZ="M12 20S4 15 4 9a4.300 4.300 0 0 1 8-2 4.300 4.300 0 0 1 8 2c0 6-8 11-8 11z";
+const REGEN='<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.500 14a4 4 0 0 1 .5-8 5 5 0 0 1 9.500 1.500 3.300 3.300 0 0 1 .5 6.500zM8 17l-1 3M12.500 17l-1 3M17 17l-1 3"/></svg>',ai=a=>`<span class="ai" style="background:var(--${a})"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${SYM[a]||STERN}"/></svg></span>`;
+const e=s=>String(s).replace(/[&<>"]/g,c=>"&#"+c.charCodeAt(0)+";");
+const load=()=>{try{return JSON.parse(localStorage.getItem("newcastle-merk"))||[]}catch{return[]}};
+let merk=new Set(load().filter(i=>by[i])),art="",grp="",nur=new Set(),sort="nah",sel=null,ich=null,v={x:0,y:0,s:1};
+const km=p=>Math.hypot((p.lat-MITTE[0])*110.9,(p.lng-MITTE[1])*93.5);
+const ORD={nah:(a,b)=>km(a)-km(b),gut:(a,b)=>b.google-a.google||b.anzahl-a.anzahl,viel:(a,b)=>b.anzahl-a.anzahl};P.sort(ORD.nah);
+const zahl=n=>n.toLocaleString("de-DE"),stern=p=>`<span class="st"><i>★</i> ${p.google.toFixed(1).replace(".",",")} <small>(${zahl(p.anzahl)})</small></span>`;
+/* Öffnungszeiten nach der Uhr in Newcastle (Sommerzeit bis 4. April 2027). fest: Zeiten an einzelnen Tagen, "?" heißt unbekannt */
+const min=s=>{const[h,m]=s.split(":");return h*60+ +(m||0)},TAGE=["Mo","Di","Mi","Do","Fr","Sa","So"],ZU=["2026-12-25","2027-01-01"];
+const uhr=m=>{if(m===1440)return"24";m%=1440;return Math.floor(m/60)+(m%60?":"+String(m%60).padStart(2,"0"):"")};
+const tag=(p,n=0)=>{const u=new Date(Date.now()+11*36e5+n*864e5),d=u.toISOString().slice(0,10),z=p.zeiten[(u.getUTCDay()+6)%7];return{d,t:(u.getUTCDay()+6)%7,m:u.getUTCHours()*60+u.getUTCMinutes(),z:p.fest?.[d]??(ZU.includes(d)&&z!=="24h"?"?":z)}};
+const teile=z=>z==="zu"||z==="?"?[]:z==="24h"?[[0,1440]]:z.split(",").map(x=>{const[a,b]=x.split("-").map(min);return[a,b<=a?b+1440:b]});
+function offen(p){if(!p.zeiten)return null;const H=tag(p),{m}=H,h=teile(H.z),g=teile(tag(p,-1).z);if(H.z==="24h")return{auf:1,s:"Immer zugänglich"};
+ for(const[a,b]of g)if(m+1440<b)return{auf:1,s:"Offen bis "+uhr(b)+" Uhr"};if(H.z==="?")return{auf:0,s:"Heute vorher prüfen"};for(const[a,b]of h)if(m>=a&&m<b)return{auf:1,s:"Offen bis "+uhr(b)+" Uhr"};
+ for(let i=0;i<14;i++){const T=tag(p,i);if(T.z==="?")return{auf:0,s:"Zu, vorher prüfen"};const n=teile(T.z).find(x=>i||x[0]>m);if(n)return{auf:0,s:"Zu, öffnet "+(i===0?"um ":i===1?"morgen um ":i<7?TAGE[T.t]+" um ":T.d.slice(8)+"."+T.d.slice(5,7)+". um ")+uhr(n[0])+" Uhr"}}return null}
+const status=p=>{const o=offen(p);return o?`<span class="${o.auf?"auf":"zug"}">${o.s}</span>`:""};
+const ZT=z=>z==="zu"?"zu":z==="?"?"vorher prüfen":z==="24h"?"rund um die Uhr":z.split(",").map(x=>x.replace("-"," bis ")).join(" und ")+" Uhr";
+const woche=p=>{if(!p.zeiten)return"";const g=[];p.zeiten.forEach((z,i)=>{const l=g.at(-1);l&&l.z===z?l.b=i:g.push({a:i,b:i,z})});const heute=tag(p).d,F=Object.entries(p.fest||{}).filter(([d])=>d>=heute),h=[];for(const[d,z]of F){const l=h.at(-1);l&&l.z===z&&new Date(d)-new Date(l.b)===864e5?l.b=d:h.push({a:d,b:d,z})}const K=d=>+d.slice(8)+"."+ +d.slice(5,7)+".";
+ return(p.zeiten.every(z=>z==="24h")?"":`<p class="k">${g.map(x=>(x.a===0&&x.b===6?"Täglich":x.a===x.b?TAGE[x.a]:TAGE[x.a]+(x.b===x.a+1?" und ":" bis ")+TAGE[x.b])+" "+ZT(x.z)).join(", ")}</p>`)+(h.length?`<p class="k"><b>Feiertage:</b> ${h.map(x=>(x.a===x.b?K(x.a):K(x.a)+" bis "+K(x.b))+" "+ZT(x.z)).join(", ")}</p>`:"")};
+const dist=p=>km(p)<1?"In der Innenstadt":(km(p)<10?km(p).toFixed(1).replace(".",","):Math.round(km(p)))+" km Luftlinie ab Innenstadt";
+const maps=p=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(p.suche);
+const herz='<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9a4.300 4.300 0 0 1 8-2 4.300 4.300 0 0 1 8 2c0 6-8 11-8 11z"/></svg>';
+const mb=p=>`<button class="merk" data-merk="${p.id}" aria-pressed="${merk.has(p.id)}" aria-label="${e(p.name)} merken">${herz}<span>${merk.has(p.id)?"Gemerkt":"Merken"}</span></button>`;
+const kopf=p=>`<h3>${ai(p.art)}<span>${e(p.name)}</span></h3>`,breit=()=>matchMedia("(min-width:900px)").matches;
+const punkt=s=>s?e(s)+".":"";
+const mehr=p=>`${p.tipp?`<p class="t">${e(p.tipp)}</p>`:""}${woche(p)}<p class="k">${punkt(p.praktisch)} ${dist(p)}.</p>`;
+const akt=p=>`<div class="a"><a class="btn main" href="${e(maps(p))}" target="_blank" rel="noopener">Google Maps</a>${mb(p)}</div>`;
+const bild=(p,c)=>p.foto?`<img class="${c}" src="fotos/${p.foto.datei}" alt="${e(p.foto.alt||p.name)}" loading="lazy">`:"";
+const klein=p=>p.foto?`<img src="fotos/k-${p.foto.datei}" alt="" loading="lazy" width="84" height="84">`:"";
+const nachweis=f=>`Foto: <a href="${e(f.quelle)}" target="_blank" rel="noopener">${e(f.urheber)}</a>, ${f.lizenzUrl?`<a href="${e(f.lizenzUrl)}" target="_blank" rel="noopener">${e(f.lizenz)}</a>`:e(f.lizenz)}`;
+const src=p=>!p.quellen.length?"":`<p class="src">Quellen: ${p.quellen.map(q=>`<a href="${e(q[1])}" target="_blank" rel="noopener">${e(q[0])}</a>`).join("")}</p>`;
+let tt;const toast=t=>{$("toast").textContent=t;$("toast").hidden=false;clearTimeout(tt);tt=setTimeout(()=>$("toast").hidden=true,2600)};
+/* Karte: Grundkarte und Satellitenbild auf Canvas, Orte und Namen als SVG darüber. 1 Einheit = 0,0001 Breitengrad, rund 11 Meter, Kartendaten in Viertel-Einheiten */
+const X=lo=>(lo-151.17)*8393,Y=la=>(-32.6-la)*1e4,WELT=[0,0,9000,6600];
+const pfad=(L,z)=>L.map(a=>"M"+a[0]+" "+a[1]+"l"+a.slice(2).join(" ")+z).join("");
+for(const k in G)G[k]=pfad(G[k],k[0]==="r"&&k.length===2?"":"z");
+const PF=Object.fromEntries(Object.entries(G).map(([k,d])=>[k,new Path2D(d)]));
+const LAB=[["Newcastle",-32.9285,151.768,1],["Merewether",-32.9455,151.747,0],["Hamilton",-32.924,151.745,0],["Adamstown",-32.937,151.727,0],["Lambton",-32.911,151.709,0],["Charlestown",-32.965,151.695,1],["Redhead",-33.012,151.712,0],["Belmont",-33.034,151.66,0],["Warners Bay",-32.969,151.647,0],["Toronto",-33.013,151.595,0],["Swansea",-33.089,151.637,1],["Catherine Hill Bay",-33.16,151.625,0],["Stockton",-32.909,151.784,0],["Maitland",-32.733,151.556,1],["Kurri Kurri",-32.819,151.48,0],["Cessnock",-32.834,151.356,1],["Pokolbin",-32.8,151.29,1],["Raymond Terrace",-32.762,151.744,0],["Flughafen",-32.796,151.834,0],["Anna Bay",-32.778,152.085,0],["Nelson Bay",-32.722,152.144,1],["Shoal Bay",-32.726,152.17,0],["Fingal Bay",-32.747,152.17,0],["Morisset",-33.108,151.487,0],
+ ["Tasmansee",-33.05,151.92,2],["Lake Macquarie",-33.075,151.58,2],["Port Stephens",-32.7,152.05,2],["Stockton Beach",-32.845,151.9,3]];
+const svg=$("svg"),blatt=$("blatt"),inh=$("inhalt"),cv=$("grund"),ziel2d=cv.getContext("2d");svg.innerHTML='<g class="lab"></g><g class="pins"></g>';
+const favs=D.favoriten.map(i=>by[i]),RUHE=matchMedia("(prefers-reduced-motion:reduce)"),NACHT=matchMedia("(prefers-color-scheme:dark)");
+let sat=false;try{sat=localStorage.getItem("newcastle-sat")==="1"}catch{}
+const HELL={sea:"#a5dbe4",ufer:1,land:"#f5f2e8",stadt:"#eee8db",wood:"#cbe2b6",gruen:"#dcedc3",sand:"#ffe08a",see:"#a5dbe4",rand:"#7fb9bf",cas:"#d3c8b4",str:"#fff",cas1:"#dba84a",str1:"#ffdf94",relief:1},
+ DUNKEL={sea:"#10303a",ufer:.16,land:"#283230",stadt:"#333c3b",wood:"#223a2d",gruen:"#29452f",sand:"#a08a4e",see:"#10303a",rand:"#3c6a70",cas:"#1b2322",str:"#55625f",cas1:"#2b2a20",str1:"#94804c",relief:.7};
+const frisch=()=>{alt=null;draw()};
+const dunkel=()=>{const t=document.documentElement.dataset.theme;return t?t==="dark":NACHT.matches};
+/* Bilder erst laden, wenn sie gebraucht werden */
+const BILD={},hol=n=>{const b=BILD[n]??=Object.assign(new Image,{onload(){b.ok=1;frisch()},src:"karte/"+n+".webp"});return b.ok?b:null};
+const KACHEL=new Set("/*KACHELN*/".split(" "));
+let netz=null,netzAn=0;const feinnetz=()=>{if(!netzAn){netzAn=1;const s=document.createElement("script");s.src="karte/netz.js";s.onload=()=>{const m=new Map;for(const a of window.NETZ||[]){const k=Math.floor(a[0]/1200)+"/"+Math.floor(a[1]/1200);m.has(k)?m.get(k).push(a):m.set(k,[a])}netz=[...m].map(([k,L])=>{const[x,y]=k.split("/");return[x*300,y*300,new Path2D(pfad(L,""))]});delete window.NETZ;frisch()};s.onerror=()=>netzAn=0;document.head.append(s)}return netz};
+/* Vorrat: die Karte wird mit Rand vorgezeichnet und beim Schieben und Zoomen nur verschoben. Neu gezeichnet wird in Ruhe oder wenn der Vorrat nicht reicht */
+const vorrat=document.createElement("canvas"),cx=vorrat.getContext("2d"),RAND=1.36;let alt=null,ruhe=0;
+function grund(W,H){
+ const d=Math.min(devicePixelRatio||1,2.5,Math.sqrt(12e6/(W*H*RAND*RAND))),w=Math.round(W*d),h=Math.round(H*d);if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h;alt=null}
+ let q=alt&&v.s/alt.s;const deckt=()=>Math.abs(v.x-alt.x)*v.s*2<=W*(RAND*q-1)&&Math.abs(v.y-alt.y)*v.s*2<=H*(RAND*q-1);
+ clearTimeout(ruhe);if(!alt||q>1.7||!deckt()){vorzeichnen(W*RAND,H*RAND,d);alt={...v};q=1}else if(q!==1)ruhe=setTimeout(()=>{alt=null;draw()},140);
+ const bw=vorrat.width*q,bh=vorrat.height*q;ziel2d.imageSmoothingEnabled=q!==1;ziel2d.drawImage(vorrat,...(q===1?[Math.round,Math.round]:[n=>n,n=>n]).map((f,i)=>f(i?h/2+(alt.y-v.y)*v.s*d-bh/2:w/2+(alt.x-v.x)*v.s*d-bw/2)),bw,bh)}
+function vorzeichnen(W,H,d){
+ const w=Math.round(W*d),h=Math.round(H*d),k=v.s*d;if(vorrat.width!==w||vorrat.height!==h){vorrat.width=w;vorrat.height=h}
+ const ox=w/2-v.x*k,oy=h/2-v.y*k,F=dunkel()?DUNKEL:HELL,px=1/k,ab=[(0-ox)/k,(0-oy)/k,(w-ox)/k,(h-oy)/k];
+ const bildAn=(b,x,y,bw,bh)=>{const x0=Math.round(ox+x*k),y0=Math.round(oy+y*k);cx.drawImage(b,x0,y0,Math.round(ox+(x+bw)*k)-x0,Math.round(oy+(y+bh)*k)-y0)};
+ cx.setTransform(1,0,0,1,0,0);cx.globalAlpha=1;const meer=sat?"#163e52":F.sea,rahmen=dunkel()?"#151e21":"#e3ebeb";cx.fillStyle=rahmen;cx.fillRect(0,0,w,h);cx.fillStyle=meer;cx.fillRect(ox,oy,9000*k,6600*k);cx.lineJoin=cx.lineCap="round";
+ const zeichnen=()=>cx.setTransform(k/4,0,0,k/4,ox,oy),linie=(p,f,b)=>{cx.strokeStyle=f;cx.lineWidth=b*d*4/k;cx.stroke(p)};
+ if(sat){const u=hol("sat");cx.imageSmoothingQuality="high";if(u)bildAn(u,0,0,9000,6600);
+  if(k>.3)for(let ty=0;ty<6;ty++)for(let tx=0;tx<8;tx++){const x=tx*1200,y=ty*1200;if(!KACHEL.has(tx+"-"+ty)||x>ab[2]||x+1200<ab[0]||y>ab[3]||y+1200<ab[1])continue;const b=hol("s"+tx+"-"+ty);if(b)bildAn(b,x,y,b.width,b.height)}
+  zeichnen();cx.globalAlpha=.55;if(v.s>.5)linie(PF.r3,"#fff",.8);linie(PF.r2,"#fff",v.s>.3?1.3:.6);linie(PF.r1,"#ffe3a0",v.s>.3?2:1.1);cx.globalAlpha=1}
+ else{const u=hol("ufer"),r=hol("relief");if(u){cx.globalAlpha=F.ufer;bildAn(u,0,0,9000,6600);cx.globalAlpha=1}
+  zeichnen();linie(PF.land,F.rand,v.s>.3?2.4:1.6);
+  for(const[n,f]of[["land",F.land],["stadt",F.stadt],["wood",F.wood],["gruen",F.gruen],["see",F.see]]){cx.fillStyle=f;cx.fill(PF[n],"evenodd")}
+  if(r){cx.setTransform(1,0,0,1,0,0);cx.globalAlpha=F.relief*Math.min(.85,Math.max(.4,1.15-v.s*.3));cx.imageSmoothingQuality="high";bildAn(r,0,0,9000,6600);cx.globalAlpha=1;zeichnen()}
+  cx.fillStyle=F.sand;cx.fill(PF.sand);linie(PF.sand,F.sand,v.s>.5?1:v.s>.2?1.6:.8);
+  const b=Math.min(3.4,Math.max(.55,v.s**.6*1.9));
+  if(v.s>.9&&feinnetz()){const N=netz.filter(n=>n[0]<ab[2]+100&&n[0]+400>ab[0]&&n[1]<ab[3]+100&&n[1]+400>ab[1]);if(v.s>1.5)for(const n of N)linie(n[2],F.cas,b*.75+1.2);for(const n of N)linie(n[2],F.str,v.s>1.5?b*.75:b*.55)}
+  if(v.s>.25){linie(PF.r3,F.cas,b+1.3);linie(PF.r2,F.cas,b*1.3+1.4)}linie(PF.r1,F.cas1,b*1.7+1.4);
+  linie(PF.r3,F.str,v.s>.25?b:.7);linie(PF.r2,F.str,v.s>.25?b*1.3:1.1);linie(PF.r1,F.str1,b*1.7)}
+ /* Alle vier Kartenränder weich ausblenden */
+ cx.setTransform(1,0,0,1,0,0);{const x1=ox+9000*k,y1=oy+6600*k,R=260*k;for(const[a,b,c,d2]of[[ox,0,ox+R,0],[x1,0,x1-R,0],[0,oy,0,oy+R],[0,y1,0,y1-R]]){const g=cx.createLinearGradient(a,b,c,d2);g.addColorStop(0,rahmen);g.addColorStop(1,rahmen+"00");cx.fillStyle=g;const l=Math.min(a,c)-2,o=Math.min(b,d2)-2;b===d2?cx.fillRect(l,oy-2,R+4,6600*k+4):cx.fillRect(ox-2,o,9000*k+4,R+4)}
+  cx.fillStyle=rahmen;cx.fillRect(0,0,w,oy+1);cx.fillRect(0,y1-1,w,h);cx.fillRect(0,0,ox+1,h);cx.fillRect(x1-1,0,w,h)}
+}
+/* Teil der Karte, den Suche und Liste nicht verdecken */
+const platz=()=>{const H=svg.clientHeight;if(breit())return{o:0,h:H};const o=124,b=Math.min(blatt.classList.contains("zieht")?blatt.offsetHeight:HOCH[stufe]*H,H*.55);return{o,h:H-o-b}};
+const SMAX=6,SMIN=()=>Math.min(svg.clientHeight/6600,platz().h/6600,svg.clientWidth/9000),grenze=t=>{const W=svg.clientWidth,H=svg.clientHeight;t.s=Math.min(SMAX,Math.max(SMIN(),t.s));const y=H/2/t.s,a=WELT[1]+y,b=WELT[3]+(H-platz().o-platz().h)/t.s-y;t.y=a<b?Math.min(Math.max(t.y,a),b):Math.min(Math.max(t.y,WELT[1]),WELT[3]);t.x=Math.min(Math.max(t.x,WELT[0]),WELT[2]);return t};
+const mitte=(la,lo,s=v.s)=>{const q=platz();return{x:X(lo),y:Y(la)+(svg.clientHeight/2-(q.o+q.h/2))/s,s}};
+let lauf=0;const halt=()=>{cancelAnimationFrame(lauf);lauf=0};
+/* weich zum Ziel, bei weiten Wegen mit etwas Abstand dazwischen */
+const flug=(z,sofort)=>{halt();z=grenze({...z});if(sofort||RUHE.matches||!svg.dataset.ok){Object.assign(v,z);return draw()}
+ const a={...v},t0=performance.now(),weg=Math.hypot(z.x-a.x,z.y-a.y)*Math.min(a.s,z.s)/svg.clientWidth,T=Math.min(900,380+weg*220),tief=Math.min(.5,Math.max(0,weg-1)*.2);
+ const f=n=>{const t=Math.min(1,(n-t0)/T),q=t<.5?4*t**3:1-(2-2*t)**3/2,s=a.s*(z.s/a.s)**q*(1-tief*Math.sin(Math.PI*q)),u=Math.abs(z.s/a.s-1)<.02?q:(1/a.s-1/(a.s*(z.s/a.s)**q))/(1/a.s-1/z.s);
+  v.x=a.x+(z.x-a.x)*u;v.y=a.y+(z.y-a.y)*u;v.s=s;malen();if(t<1)lauf=requestAnimationFrame(f);else{lauf=0;Object.assign(v,z);malen()}};lauf=requestAnimationFrame(f)};
+const fit=(a,sofort)=>{const W=svg.clientWidth;if(!W)return;const s=Math.min(3,(W-(breit()?80:60))/(X(a[3])-X(a[2])),platz().h*.92/(Y(a[0])-Y(a[1])));flug(mitte((a[0]+a[1])/2,(a[2]+a[3])/2,s),sofort)};
+const ganz=()=>fit([-33.15,-32.67,151.23,152.2]),insel=so=>breit()?fit([-33.14,-32.68,151.4,152.2],so===1):fit([-33.13,-32.86,151.58,151.84],so===1);
+const alle=(L,min=.02,so)=>{if(!L.length||L.length>28)return insel(so);const a=L.map(p=>p.lat),o=L.map(p=>p.lng),la=[Math.min(...a),Math.max(...a)],lo=[Math.min(...o),Math.max(...o)],r=Math.max(min-(la[1]-la[0]),(la[1]-la[0])*.3)/2,s=Math.max(min-(lo[1]-lo[0]),(lo[1]-lo[0])*.3)/2;fit([la[0]-r,la[1]+r,lo[0]-s,lo[1]+s],so)};
+let grpn=[],bald=0;const draw=()=>{bald||=requestAnimationFrame(()=>{bald=0;malen()})};
+const ring=(g,r)=>{const n=g.L.length,z={};for(const p of g.L)z[p.art]=(z[p.art]||0)+1;const A=Object.entries(z);if(A.length===1)return`<circle cx="${g.x}" cy="${g.y}" r="${r}" style="fill:none;stroke:var(--${A[0][0]});stroke-width:4"/>`;let w=-Math.PI/2;const p=a=>(g.x+r*Math.cos(a)).toFixed(1)+" "+(g.y+r*Math.sin(a)).toFixed(1);
+ return A.map(([a,m])=>{const b=w+m/n*2*Math.PI,s=`<path d="M${p(w+.06)}A${r} ${r} 0 ${m/n>.5?1:0} 1 ${p(b-.06)}" style="stroke:var(--${a})"/>`;w=b;return s}).join("")};
+function malen(){
+ const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;grund(W,H);const T=(la,lo)=>[(X(lo)-v.x)*v.s+W/2,(Y(la)-v.y)*v.s+H/2];
+ svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.dataset.v=[v.x,v.y,v.s].map(n=>n.toFixed(3));
+ /* Eng liegende Orte zusammenfassen */
+ grpn=[];for(const p of zeig()){const[x,y]=T(p.lat,p.lng),g=p.id!==sel&&v.s<SMAX*.8&&grpn.find(g=>g.L[0].id!==sel&&Math.hypot(g.x-x,g.y-y)<33);if(g){g.L.push(p);const n=g.L.length;g.x+=(x-g.x)/n;g.y+=(y-g.y)/n}else grpn.push({x,y,L:[p]})}
+ const box=[],frei=(x,y,b,h=16)=>{const q=[x,y-h*.8,x+b,y+h*.25];if(q[0]<2||q[2]>W-2||box.some(c=>q[0]<c[2]&&q[2]>c[0]&&q[1]<c[3]&&q[3]>c[1]))return 0;box.push(q);return 1};
+ if(!breit()){const q=platz(),u=q.o+q.h;box.push([0,0,W,q.o-8],[W-64,u-(innerHeight>700?212:112),W,u],[0,u-76,192,u])}else box.push([W-64,H-230,W,H],[0,H-80,200,H]);
+ const da=g=>g.x>-60&&g.x<W+60&&g.y>-60&&g.y<H+60,klein=v.s<.2&&grpn.length>14,R=klein?11:13;grpn=grpn.filter(da).sort((a,b)=>(a.L[0].id===sel)-(b.L[0].id===sel)||a.y-b.y);
+ for(const g of grpn){const s=g.L.length===1&&g.L[0].id===sel,r=g.L.length>1?(g.L.length>9?20:17):R+2;box.push(s?[g.x-24,g.y-58,g.x+24,g.y+2]:[g.x-r,g.y-r,g.x+r,g.y+r])}
+ let h="",t="",l="";
+ for(const g of grpn){const p=g.L[0],n=g.L.length,s=n===1&&p.id===sel,x=g.x,y=g.y;
+  if(n>1){const r=n>9?18:15.5;h+=`<g class="pin grp"><title>${n} Orte</title><circle cx="${x}" cy="${y}" r="${r+2}"/>${ring(g,r)}<text x="${x}" y="${y+5}">${n}</text>${g.L.some(p=>p.fav)?`<path class="stern" style="stroke:#fff;stroke-width:3;fill:var(--sun)" transform="translate(${x+r*.35} ${y-r*1.45}) scale(.68)" d="${STERN}"/>`:""}</g>`;continue}
+  const z=merk.has(p.id)?["herz",HERZ]:p.fav?["stern",STERN]:null;
+  h+=s?`<g class="pin wahlpin" data-id="${p.id}"><title>${e(p.name)}</title><path d="M${x} ${y}c-5-9-21-17-21-33a21 21 0 0 1 42 0c0 16-16 24-21 33z" style="fill:var(--${p.art})" stroke="#fff" stroke-width="2.500"/><circle cx="${x}" cy="${y-33}" r="17" style="fill:var(--${p.art});filter:none;stroke-width:0"/>${p.foto?`<clipPath id="rund"><circle cx="${x}" cy="${y-33}" r="17"/></clipPath><image href="fotos/k-${p.foto.datei}" x="${x-17}" y="${y-50}" width="34" height="34" preserveAspectRatio="xMidYMid slice" clip-path="url(#rund)"/>`:`<path class="z" transform="translate(${x-12} ${y-45})" d="${SYM[p.art]}"/>`}</g>`
+  :`<g class="pin" data-id="${p.id}"><title>${e(p.name)}</title><circle cx="${x}" cy="${y}" r="${R}" style="fill:var(--${p.art})"/><path class="z" transform="translate(${x-R*.65} ${y-R*.65}) scale(${R*1.3/24})" d="${SYM[p.art]}"/>${z?`<path class="${z[0]}" transform="translate(${x+R*.15} ${y-R*1.35}) scale(.58)" d="${z[1]}"/>`:""}</g>`}
+ const orte=arten=>{for(const[n,la,lo,a]of LAB)if(arten.includes(a)&&(a!==3||v.s>.35)){const[x,y]=T(la,lo),b=n.length*(a===1?8.4:7)+6;if(x>-80&&x<W+80&&y>-20&&y<H+20&&frei(x-b/2,y,b))l+=`<text class="ort ${a===1?"g":a>1?"w":""}" x="${x}" y="${y}">${n}</text>`}};
+ /* Von weitem zählen die Ortsnamen, aus der Nähe die Lokale und Strände */
+ if(v.s<.3)orte([1,2]);
+ for(const g of[...grpn].reverse())if(g.L.length===1){const n=g.L[0].name,s=g.L[0].id===sel,b=n.length*7.3+6,r=s?24:R+4;
+  for(const[x,y,q]of s?[[g.x+27,g.y-28,0],[g.x-27-b,g.y-28,2],[g.x-b/2,g.y+18,1]]:[[g.x+r,g.y+5,0],[g.x-r-b,g.y+5,2],[g.x-b/2,g.y+r+12,1],[g.x-b/2,g.y-r-4,1]])if(frei(x,y,b)){t+=`<text x="${q===1?x+b/2:q?x+b:x}" y="${y}" text-anchor="${["start","middle","end"][q]}">${e(n)}</text>`;break}}
+ orte(v.s<.3?[0]:[1,0,2,3]);
+ svg.querySelector(".lab").innerHTML=l;
+ if(ich){const q=T(...ich);h+=`<circle class="hier" cx="${q[0]}" cy="${q[1]}" r="9" fill="#1a73ff"/><circle cx="${q[0]}" cy="${q[1]}" r="9" fill="#1a73ff" stroke="#fff" stroke-width="3"/>`}
+ svg.querySelector(".pins").innerHTML=h+t;
+ const m=[50,20,10,5,2,1,.5,.2,.1].find(m=>m*90.4*v.s<88)||.1,M=$("masstab");M.firstChild.style.width=m*90.4*v.s+"px";M.querySelector("b").textContent=m<1?m*1000+" m":m+" km";
+}
+const satz=()=>{$("map").classList.toggle("sat",sat);const b=$("satan");b.firstChild.textContent=sat?"Karte":"Satellit";b.setAttribute("aria-label",sat?"Zur Karte wechseln":"Zum Satellitenbild wechseln");b.style.backgroundImage=sat?"linear-gradient(120deg,#a5dbe4 38%,#ffe08a 38% 44%,#cbe2b6 44%)":"url(karte/mini.webp)";$("masstab").querySelector("span").textContent=sat?"© Copernicus Sentinel":"© OpenStreetMap"};satz();
+$("satan").onclick=()=>{sat=!sat;try{localStorage.setItem("newcastle-sat",+sat)}catch{}satz();frisch()};
+NACHT.addEventListener("change",frisch);new MutationObserver(frisch).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+const passt=p=>(!art||p.art===art)&&(!grp||p.gruppe===grp)&&[...nur].every(n=>n==="auf"?offen(p)?.auf:n==="regen"?p.regen:n==="frei"?p.frei:merk.has(p.id));
+const zeig=()=>{const s=$("q").value.trim().toLowerCase();return P.filter(p=>passt(p)&&(!s||[p.name,p.text,p.praktisch,p.tipp,ART[p.art],GRP[p.gruppe]].join(" ").toLowerCase().includes(s))).sort(ORD[sort])};
+const orteN=n=>n===1?"1 Ort":n+" Orte";
+const zeile=p=>`<button class="zeile" data-ort="${p.id}"><div>${kopf(p)}<span>${stern(p)}${offen(p)?` &nbsp;${status(p)}`:""}</span><span class="k">${e(p.text)}</span></div>${klein(p)}</button>`;
+const taste=(d,w,n,an)=>`<button data-${d}="${w}" aria-pressed="${!!an}">${n}</button>`;
+function liste(){const L=zeig(),k=nur.size+(sort!=="nah")+(["cafe","natur","kultur"].includes(art)?1:0);
+ $("zahl").textContent=orteN(L.length)+(art?" · "+ART[art]:"");if(sel)$("zahl").textContent=ART[by[sel].art];$("fn").textContent=k?`Filter (${k})`:"Filter";$("fzu").textContent=orteN(L.length)+" anzeigen";
+ if(!sel){const G=art==="pub"&&!grp&&!$("q").value?Object.keys(GRP):null;inh.innerHTML=!L.length?`<p style="padding:14px 0">Kein Ort passt zu dieser Auswahl.</p><button data-weg>Filter zurücksetzen</button>`:G?G.map(g=>{const l=L.filter(p=>p.gruppe===g);return l.length?`<h2>${GRP[g]}</h2>${l.map(zeile).join("")}`:""}).join(""):L.map(zeile).join("")}
+ $("chips").innerHTML=art==="pub"?taste("art","pub",ai("pub")+"Pubs und Wein ×",1)+Object.entries({steak:"Steak",bier:"Brauereien",essen:"Lokale",wein:"Wein"}).map(([g,n])=>taste("grp",g,n,g===grp)).join(""):["strand","pub","blick"].map(a=>taste("art",a,ai(a)+(a==="pub"?"Pubs":ART[a]),a===art)).join("")+taste("nur","regen",REGEN+"Bei Regen",nur.has("regen"));
+ $("wart").innerHTML=Object.entries(ART).map(([a,n])=>taste("art",a,n,a===art)).join("");$("wnur").innerHTML=Object.entries(NUR).map(([a,n])=>taste("nur",a,n,nur.has(a))).join("");$("wsort").innerHTML=Object.entries(SORT).map(([a,n])=>taste("sort",a,n,a===sort)).join("")}
+const neu=()=>{if(sel)return geh("orte");liste();inh.scrollTop=0;alle(zeig(),.05)};
+/* Blatt mit drei Höhen */
+let stufe=1;const HOCH=[.17,.46,.84];
+const stelle=n=>{stufe=n;$("orte").dataset.stufe=n;$("orte").style.setProperty("--h",HOCH[n]*100+"%")};stelle(1);
+{let y0=null,h0,weit=0;const g=$("griff");
+ g.addEventListener("pointerdown",ev=>{if(breit())return;y0=ev.clientY;h0=blatt.offsetHeight;weit=0;g.setPointerCapture(ev.pointerId);blatt.classList.add("zieht")});
+ g.addEventListener("pointermove",ev=>{if(y0===null)return;weit=Math.max(weit,Math.abs(ev.clientY-y0));const H=$("orte").clientHeight;$("orte").style.setProperty("--h",Math.min(H*.88,Math.max(70,h0+y0-ev.clientY))+"px")});
+ const los=ev=>{if(y0===null)return;const H=$("orte").clientHeight,a=blatt.offsetHeight/H,d=y0-ev.clientY;y0=null;blatt.classList.remove("zieht");if(weit<6)return stelle(stufe);let n=HOCH.reduce((b,h,i)=>Math.abs(h-a)<Math.abs(HOCH[b]-a)?i:b,0);if(n===stufe&&Math.abs(d)>40)n=Math.min(2,Math.max(0,n+Math.sign(d)));stelle(n)};
+ g.addEventListener("pointerup",los);g.addEventListener("pointercancel",los);
+ g.addEventListener("click",()=>{if(weit<6)stelle(stufe===2?0:stufe+1)})}
+let listenort=0;
+function detail(p){if(!sel)listenort=inh.scrollTop;sel=p.id;if(!zeig().includes(p)){art=grp="";nur.clear();$("q").value=""}liste();
+ inh.innerHTML=`<div class="det"><button data-zurueck style="justify-self:start;border:0;padding-inline:0;color:var(--acc)">‹ Alle Orte</button><h2>${e(p.name)}</h2><p>${stern(p)} &nbsp;${status(p)}</p>${p.foto?`<figure>${bild(p,"gross")}<figcaption>${nachweis(p.foto)}</figcaption></figure>`:""}<p>${e(p.text)}</p>${mehr(p)}${akt(p)}${src(p)}</div>`;
+ inh.scrollTop=0;if(stufe!==1&&!breit())stelle(1);if(svg.clientWidth){flug(mitte(p.lat,p.lng,Math.max(v.s,.55)))}}
+function schliess(){if(!sel)return;sel=null;liste();inh.scrollTop=listenort;draw()}
+/* Start und Merkliste */
+const mini=p=>`<svg class="bild" viewBox="${X(p.lng)-150} ${Y(p.lat)-90} 300 180" style="background:var(--sea)" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g transform="scale(.25)"><use href="#umriss" fill="var(--land)" stroke="var(--shore)" stroke-width="20" paint-order="stroke"/><use href="#wald" fill="var(--wood)"/><use href="#sand" fill="#f3d98b"/><use href="#strassen" fill="none" stroke="var(--road)" stroke-width="12"/></g><circle cx="${X(p.lng)}" cy="${Y(p.lat)}" r="13" style="fill:var(--${p.art})" stroke="#fff" stroke-width="4"/></svg>`;
+const kachel=p=>`<article class="fk"><button data-ort="${p.id}">${bild(p,"bild")||mini(p)}<h3>${e(p.name)}</h3><span>${stern(p)}</span><br><span class="k">${status(p)||punkt(p.praktisch)}</span></button>${mb(p)}</article>`;
+document.body.insertAdjacentHTML("beforeend",`<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="umriss" d="${G.land}"/><path id="wald" d="${G.wood}"/><path id="sand" d="${G.sand}"/><path id="strassen" d="${G.r1+G.r2+G.r3}"/></defs></svg>`);
+$("intro").textContent=`${P.length} Orte zum Baden, Wandern und Einkehren, von der Stadt bis Port Stephens und ins Hunter Valley.`;
+if(D.titelfoto){$("hbild").src="fotos/"+D.titelfoto.datei;$("hbild").hidden=false}
+$("kat").innerHTML=Object.entries(ART).map(([a,n])=>{const f=D.kacheln[a];return`<button data-kat="${a}" class="${f?"mit":""}">${f?`<img src="fotos/${f}" alt="" loading="lazy">`:ai(a)}<b>${n}</b><span>${orteN(P.filter(p=>p.art===a).length)}</span></button>`}).join("");
+$("favs").innerHTML=favs.map(kachel).join("");
+$("tipps").innerHTML=D.regentipps.map(i=>`<li>${zeile(by[i])}</li>`).join("");
+$("alleregen").textContent=`Alle ${P.filter(p=>p.regen).length} Orte für Regentage ansehen`;
+$("wetter").innerHTML=`<p class="k" style="margin-top:12px">${e(D.vorhersage)} Aktuell beim <a href="https://www.bom.gov.au/nsw/forecasts/newcastle.shtml">Wetterdienst BOM</a>.</p>`;
+for(const k of["klima","ebbe"])$(k).innerHTML=D[k].map(t=>`<dt>${e(t[0])}</dt><dd>${e(t[1])}</dd>`).join("");
+{const F=[...new Map([D.titelfoto,...P.map(p=>p.foto),...(D.weitereFotos||[])].filter(Boolean).map(f=>[f.quelle,f])).values()];$("credits").parentElement.hidden=!F.length;$("credits").innerHTML=F.map(f=>`<li>${e(f.alt||"")}. ${nachweis(f)}, zugeschnitten und verkleinert</li>`).join("")}
+$("termine").innerHTML=D.termine.map(t=>`<dt>${e(t[0])}</dt><dd>${e(t[1])}</dd>`).join("");
+$("stand").textContent=D.stand;$("ver").textContent="Version "+D.version;
+const teiltext=()=>{const L=P.filter(p=>merk.has(p.id));return"Meine Newcastle-Auswahl:\n"+L.map(p=>"• "+p.name+" ("+ART[p.art]+")").join("\n")+(WEB?"\n\n"+location.origin+location.pathname+"?m="+L.map(p=>p.id).join(","):"")};
+function merkliste(){const L=P.filter(p=>merk.has(p.id));$("n").textContent=L.length||"";$("teilen").hidden=!L.length;$("mliste").innerHTML=L.map(kachel).join("")||`<div><p>Noch nichts gemerkt.</p><p><a class="btn main" style="margin-top:12px" href="#orte">Orte ansehen</a></p></div>`;$("wa").href="https://wa.me/?text="+encodeURIComponent(teiltext())}
+const sichern=()=>{try{localStorage.setItem("newcastle-merk",JSON.stringify([...merk]))}catch{}merkliste();if(nur.has("merk")&&!sel)liste();draw()};
+/* Bereiche */
+const SEK=["start","orte","merken","wissen"];let da="",tief=0;
+function sicht(h){let[id,ort]=h.split("/");if(!SEK.includes(id))id="start";
+ if(id!==da){da=id;for(const s of SEK)$(s).hidden=s!==id;document.querySelectorAll("#tabs a").forEach(a=>a.hash==="#"+id?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));scrollTo(0,0)}
+ if(id==="orte"){if(by[ort])detail(by[ort]);else schliess()}}
+function geh(h){try{history.pushState(null,"","#"+h);tief++}catch{}sicht(h)}
+addEventListener("popstate",()=>{tief=Math.max(0,tief-1);sicht(location.hash.slice(1))});
+const wechsel=f=>document.startViewTransition&&!matchMedia("(prefers-reduced-motion:reduce)").matches?document.startViewTransition(f):f();
+document.addEventListener("click",ev=>{const t=ev.target.closest("a[href^='#'],button");if(!t)return;const d=t.dataset;
+ if(d.kat||t.id==="alleregen"){art=d.kat||"";grp="";nur=new Set(d.kat?[]:["regen"]);$("q").value="";sel=null;wechsel(()=>{geh("orte");liste();inh.scrollTop=0;alle(zeig(),.05)})}
+ else if(t.hash){ev.preventDefault();const id=t.hash.slice(1);if(id===da){if(sel)geh(id);else scrollTo({top:0,behavior:"smooth"})}else wechsel(()=>geh(id))}
+ else if(d.merk){const i=d.merk,an=!merk.has(i);an?merk.add(i):merk.delete(i);document.querySelectorAll(`[data-merk="${i}"]`).forEach(b=>{b.setAttribute("aria-pressed",an);b.querySelector("span").textContent=an?"Gemerkt":"Merken"});sichern();toast(by[i].name+(an?" ist gemerkt":" ist entfernt"))}
+ else if(d.ort)geh("orte/"+d.ort);
+ else if("zurueck"in d)geh("orte");
+ else if("art"in d){art=art===d.art?"":d.art;grp="";neu()}
+ else if("grp"in d){grp=grp===d.grp?"":d.grp;neu()}
+ else if("nur"in d){nur.has(d.nur)?nur.delete(d.nur):nur.add(d.nur);neu()}
+ else if("sort"in d){sort=d.sort;neu()}
+ else if("weg"in d||t.id==="fweg"){art=grp="";nur.clear();sort="nah";$("q").value="";neu()}});
+$("fauf").onclick=()=>$("filter").showModal();$("fzu").onclick=()=>$("filter").close();$("filter").onclick=ev=>{if(ev.target===$("filter"))$("filter").close()};
+$("q").oninput=()=>{if(sel){sel=null;try{history.replaceState(null,"","#orte")}catch{}}liste();inh.scrollTop=0;draw()};
+$("q").onfocus=()=>{if(!breit())stelle(1)};
+$("mkarte").onclick=()=>{art=grp="";nur=new Set(["merk"]);$("q").value="";sel=null;geh("orte");liste();alle(zeig())};
+$("kopie").onclick=async()=>{const t=teiltext();try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement("textarea");a.value=t;document.body.append(a);a.select();const ok=document.execCommand("copy");a.remove();if(!ok)return toast("Kopieren ging nicht, bitte WhatsApp nehmen")}toast("Text ist kopiert")};
+/* Kartenbedienung */
+const ziel=(k,px=svg.clientWidth/2,py=svg.clientHeight/2)=>{const W=svg.clientWidth/2,H=svg.clientHeight/2,n=Math.min(SMAX,Math.max(SMIN(),v.s*k));return{x:v.x+(px-W)/v.s-(px-W)/n,y:v.y+(py-H)/v.s-(py-H)/n,s:n}};
+const sichtbar=()=>{const q=platz();return[svg.clientWidth/2,q.o+q.h/2]};
+$("zin").onclick=()=>flug(ziel(1.9,...sichtbar()));$("zout").onclick=()=>flug(ziel(1/1.9,...sichtbar()));$("zall").onclick=ganz;
+const pt=new Map();let weg=0,tempo=[0,0],zeit=0,tipp=0;const pos=(ev,s=svg)=>{const r=s.getBoundingClientRect();return[ev.clientX-r.left,ev.clientY-r.top]};
+svg.addEventListener("pointerdown",ev=>{halt();tempo=[0,0];pt.set(ev.pointerId,pos(ev));if(pt.size===1)weg=0});
+addEventListener("pointermove",ev=>{if(!pt.has(ev.pointerId))return;const o=pt.get(ev.pointerId),n=pos(ev);
+ if(pt.size===2){const q=[...pt].find(z=>z[0]!==ev.pointerId)[1],a=Math.hypot(o[0]-q[0],o[1]-q[1]),b=Math.hypot(n[0]-q[0],n[1]-q[1]),m=[(o[0]+q[0])/2,(o[1]+q[1])/2];if(a>0){const z=ziel(b/a,...m);z.x-=(n[0]-o[0])/2/z.s;z.y-=(n[1]-o[1])/2/z.s;Object.assign(v,grenze(z));draw()}weg=9}
+ else{const dx=n[0]-o[0],dy=n[1]-o[1],dt=Math.max(1,ev.timeStamp-zeit);weg+=Math.hypot(dx,dy);if(weg>4){Object.assign(v,grenze({x:v.x-dx/v.s,y:v.y-dy/v.s,s:v.s}));tempo=[tempo[0]*.6+dx/dt*.4,tempo[1]*.6+dy/dt*.4];draw()}}zeit=ev.timeStamp;pt.set(ev.pointerId,n)});
+/* Karte gleitet nach dem Loslassen aus */
+const los=ev=>{if(!pt.delete(ev.pointerId)||pt.size||weg<5||ev.timeStamp-zeit>60||RUHE.matches||Math.hypot(...tempo)<.15)return;let l=performance.now();const f=n=>{const dt=Math.min(40,Math.max(0,n-l));l=n;const b=Math.exp(-dt/260);Object.assign(v,grenze({x:v.x-tempo[0]*dt/v.s,y:v.y-tempo[1]*dt/v.s,s:v.s}));tempo=tempo.map(t=>t*b);malen();lauf=Math.hypot(...tempo)>.02?requestAnimationFrame(f):0};lauf=requestAnimationFrame(f)};
+for(const t of["pointerup","pointercancel"])addEventListener(t,los);
+svg.addEventListener("click",ev=>{if(weg>4)return;const q=pos(ev);let b=null,m=28;for(const g of grpn){const s=g.L[0].id===sel,d=Math.min(Math.hypot(g.x-q[0],g.y-q[1]),s?Math.hypot(g.x-q[0],g.y-33-q[1]):99);if(d<m){m=d;b=g}}
+ if(!b){const n=ev.timeStamp;if(n-tipp<320){tipp=0;return flug(ziel(2.2,...q))}tipp=n;setTimeout(()=>{if(tipp!==n)return;if(sel)geh("orte");else if(!breit())stelle(0)},330);return}if(b.L.length===1)geh("orte/"+b.L[0].id);else{if(sel)geh("orte");alle(b.L,.0015)}});
+svg.addEventListener("wheel",ev=>{ev.preventDefault();halt();Object.assign(v,grenze(ziel(Math.exp(-ev.deltaY*(ev.ctrlKey?.01:.0025)),...pos(ev))));draw()},{passive:false});
+/* Nur als eigene Webseite */
+if(WEB){
+ for(const[r,h]of[["manifest","manifest.webmanifest"],["apple-touch-icon","icons/apple-touch-icon.png"],["icon","icons/icon-192.png"]]){const l=document.createElement("link");l.rel=r;l.href=h;document.head.append(l)}
+ if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+ if(navigator.geolocation){$("ich").hidden=false;$("ich").onclick=()=>navigator.geolocation.getCurrentPosition(g=>{ich=[g.coords.latitude,g.coords.longitude];if(ich[0]<-33.26||ich[0]>-32.6||ich[1]<151.17||ich[1]>152.24)return toast("Du bist gerade außerhalb der Karte");flug(mitte(...ich,Math.max(v.s,.5)))},()=>toast("Standort ist nicht freigegeben"))}
+ fetch("https://api.open-meteo.com/v1/forecast?latitude=-32.93&longitude=151.78&daily=temperature_2m_max,precipitation_probability_max&timezone=Australia%2FSydney&forecast_days=5").then(r=>r.json()).then(w=>{$("wetter").innerHTML=`<h3 style="margin-top:22px">Vorhersage für Newcastle</h3><dl class="reihe">${w.daily.time.map((t,i)=>`<dt>${new Date(t+"T12:00").toLocaleDateString("de-DE",{weekday:"short",day:"numeric",month:"numeric"})}</dt><dd>${Math.round(w.daily.temperature_2m_max[i])} Grad, Regen ${+w.daily.precipitation_probability_max[i]} %</dd>`).join("")}</dl>`}).catch(()=>{});
+ const g=(new URLSearchParams(location.search).get("m")||"").split(",").filter(i=>by[i]);
+ if(g.length){$("gtext").textContent="Mit dir geteilt: "+g.map(i=>by[i].name).join(", ");$("geteilt").hidden=false;$("gnehmen").onclick=()=>{g.forEach(i=>merk.add(i));sichern();$("geteilt").hidden=true;geh("merken")}}
+}
+merkliste();liste();sicht(location.hash.slice(1));
+new ResizeObserver(()=>{if(!svg.clientWidth)return;if(!svg.dataset.ok){svg.dataset.ok=1;if(sel)Object.assign(v,mitte(by[sel].lat,by[sel].lng,.55));else return alle(zeig(),.05,1)}draw()}).observe(svg);
+}
+</script></body></html>
