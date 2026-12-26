@@ -1,6 +1,6 @@
 # Newcastle im Sommer
 
-Seite mit Karte, 51 Orten, Öffnungszeiten über die Feiertage, Ebbe-Zeiten und Merkliste. Technik von der Phuket-Seite übernommen.
+Seite mit Karte, 52 Orten, Öffnungszeiten über die Feiertage, Ebbe-Zeiten und Merkliste. Technik von der Phuket-Seite übernommen.
 
 - `index.html` ist das fertige Ergebnis. Nicht von Hand ändern. Inhalte: `bau/build.js`, Aussehen: `bau/tpl.html`, danach `node bau/build.js`.
 - Prüfen: `node bau/test.js <voller Pfad zu diesem Ordner>`. Bei jeder Version den Cache-Namen in `sw.js` hochzählen, bei neuen Fotos dort die Liste ergänzen.
