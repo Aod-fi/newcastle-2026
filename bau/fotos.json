@@ -206,7 +206,7 @@
   "natur": "glenrock-lagune.jpg",
   "blick": "strzelecki-lookout.jpg",
   "pub": "bier.jpg",
-  "cafe": "",
+  "cafe": "cafe.jpg",
   "kultur": "newcastle-art-gallery.jpg"
  },
  "weitere": [
@@ -233,6 +233,14 @@
    "lizenz": "CC BY-SA 4.0",
    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "quelle": "https://commons.wikimedia.org/wiki/File:Glenrock_State_Conservation_Area.jpg"
+  },
+  {
+   "datei": "cafe.jpg",
+   "alt": "Flat White, Symbolbild aus Adelaide",
+   "urheber": "Ashton 29",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "quelle": "https://commons.wikimedia.org/wiki/File:Flat_white_at_an_Adelaide_cafe.jpg"
   }
  ]
 }
