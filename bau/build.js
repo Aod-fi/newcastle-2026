@@ -74,7 +74,7 @@ const orte=O.map(o=>{const id=o.i||slug(o.n),p={id,name:o.n,art:o.a,lat:o.p[0],l
  p.quellen=o.q.map(q=>{const w=typeof q==="string"?Q[q]:q;if(!w)throw"Quelle fehlt: "+q;return w});
  const min=o.a==="pub"?4.1:4.4;
  if(!p.text||!p.suche||!(p.google>=min)||!(p.anzahl>50)||p.zeiten&&p.zeiten.length!==7||o.a==="pub"&&!o.gr)throw JSON.stringify(p);return p});
-const D={version:"1.1",stand:"26.12.2026",titelfoto:FOTO.titel,kacheln:FOTO.kacheln,weitereFotos:FOTO.weitere,
+const D={version:"1.2",stand:"26.12.2026",titelfoto:FOTO.titel,kacheln:FOTO.kacheln,weitereFotos:FOTO.weitere,
 favoriten:["redhead-beach","8-at-trinity","newcastle-memorial-walk","merewether-ocean-baths","tomaree-head","stockton-duenen"],
 regentipps:["newcastle-museum","newcastle-art-gallery","the-happy-wombat","modus-merewether","foghorn-brewery","maitland-regional-art-gallery"],
 termine:[["Ab Sa 26.","Summer Fun Carnival am Camp Shortland, Fahrgeschäfte bis 10. Januar"],["So 27.","Tomaree Markets in Nelson Bay, 9 bis 13 Uhr"],["Do 31.","Silvester im Foreshore Park ab 17 Uhr, Feuerwerk um 21 Uhr, Eintritt frei. Auch Nelson Bay hat um 21 Uhr Feuerwerk"],["Sa 2.1.","Jungle Kings live bei Grainfed Brewing, Eintritt frei"],["So 3.1.","Legacy Markets in Nelson Bay, 9 bis 15 Uhr"],["Bis 31.1.","Christmas Lights Spectacular in den Hunter Valley Gardens, abends"]],
